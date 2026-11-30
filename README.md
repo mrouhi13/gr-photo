@@ -36,7 +36,8 @@
   <a href="docs/readme/README.ko.md">한국어</a> ·
   <a href="docs/readme/README.zh.md">中文简体</a> ·
   <a href="docs/readme/README.zh-Hant.md">中文繁體</a> ·
-  <a href="docs/readme/README.ja.md">日本語</a>
+  <a href="docs/readme/README.ja.md">日本語</a> ·
+  <a href="docs/readme/README.fa.md">فارسی</a>
 </p>
 
 **GR Photo** is a companion app for Ricoh GR cameras (GR III, GR IIIx and GR IV) on iOS and Android.

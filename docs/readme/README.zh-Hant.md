@@ -36,7 +36,8 @@
   <a href="README.ko.md">한국어</a> ·
   <a href="README.zh.md">中文简体</a> ·
   <b>中文繁體</b> ·
-  <a href="README.ja.md">日本語</a>
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.fa.md">فارسی</a>
 </p>
 
 **GR Photo** 是 Ricoh GR 相機（GR III、GR IIIx 和 GR IV）的搭配 App，支援 iOS 與 Android。它可以瀏覽並下載相機裡的照片、當作附即時取景的遙控快門，還能把你的影像控制風格集中收在一處。它力求快速、好用，並且把相機的色彩設定檔管理好：儲存照片拍攝時所用的風格、對照預覽加以編輯，再載入相機的自定義欄位。
